@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First HTML Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+          max-width: 900px;
+          margin: 0 auto;
+          text-align: center;
+        }
+        table {
+            margin: 0 auto;
+            background-color: #d12e90;
+            }
+            ul {
+                list-style-position: inside;
+                padding: 0;
+            }
+            h1 {
+                color: rgb(89, 225, 187);
+            }
+            .transition-button {
+                background-color: #9d4caf;
+                padding: 10px 20px;
+                border: none;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+            .transition-button:hover {
+                background-color: #ff69b4;
+            }
+            .animation-box {
+               position: relative;
+                animation: move 2s infinite alternate;
+            }
+            @keyframes move {
+                from { left: 0; }
+                to { left: 100px; }
+            }
+            .pseudo-list li:nth-child(odd) {
+                background-color: rgb(238, 73, 200);
+            }
+            .pseudo-list li:nth-child(even) {
+                background-color: #a81993;
+            }
+            .pseudo-list li {
+                font-weight: bold;
+            }
+            .filter-image {
+                filter: grayscale(100%);
+            transition: filter 0.3s ease;
+            }
+            .filter-image:hover {
+                filter: grayscale(0%);
+            }
+            .quote {
+                position: relative;
+                padding-left: 20px;
+                font-style: italic;
+            }
+            .quote::before {
+                content: "“";
+                position: absolute;
+                left: 0;
+                top: 0;
+                color:#ff69b4
+            }
+           .content-box {
+    position: relative;
+    isolation: isolate;
+    background-color: rgb(236, 184, 218);
+    border-radius: 100px;
+    padding: 50px 60px;
+    margin-top: 80px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.content-box::before,
+.content-box::after {
+    content: '';
+    position: absolute;
+    background-color: rgb(236, 184, 218);
+    border-radius: 50%;
+    z-index: -1;
+}
+.content-box::before,
+.content-box::after {
+    width: 90px;
+    height: 90px;
+    top: -40px;
+}
+.content-box::before {
+    left: 88px;
+}
+.content-box::after {
+    right: 88px;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+.grid-item {
+    background-color: #d12e90;
+    padding: 20px;
+    text-align: center;
+}   
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+    .flex-item {
+        background-color: #b40c70;
+        padding: 20px;
+        text-align: center;
+    }   
+    .responsive-box {
+            padding: 20px;
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            .responsive-box {
+                background-color: lightpink;    
+            }
+        }  
+        @media (min-width: 601px) {
+            .responsive-box {
+                background-color: plum;
+            }
+        }  
+        .responsive-container {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .column {
+            flex: 1;
+            padding: 10px;
+            background-color: #d12e90;
+        }
+        @media (max-width: 1200px) {
+            .column {
+                flex: 100%;
+            }
+        }
+        .responsive-image {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1 style="color: rgb(187, 12, 222);">ᗯEᒪᑕOᗰE TO ᗰᗩᖇIᗩ'ᔕ ᑭᗩGE</h1>
+    <nav class="navbar navbar-expand-xl pink-nav">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <span class="d-none d-xl-inline">⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊︵‿₊˚‧︵‿₊୨ᰔ୧₊︵‧˚₊⊹</span>
+                <span class="d-xl-none">⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‿‧˚₊‿︵‿₊˚‧‿︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
+</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobbies">My Hobbies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">My Ongoing Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Me</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<main>
+    <section>
+        <h2>ᔕTEᑭᔕ TOᗯᗩᖇᗪᔕ ᗩ ᗷETTEᖇ ᒪIᖴE</h2>
+        <div class="container">
+             <div class="row g-2">
+           <div class="col-md-4 col-12"><div class="grid-item">Try to be your best self</div></div>
+        <div class="col-md-4 col-12"><div class="grid-item">Try to travel the world</div></div>
+        <div class="col-md-4 col-12"><div class="grid-item">Enjoy the little things in life</div></div>
+        <div class="col-md-4 col-12"><div class="grid-item">Do things that make you happy</div></div>
+        <div class="col-md-4 col-12"><div class="grid-item">Eat things you enjoy</div></div>
+        <div class="col-md-4 col-12"><div class="grid-item">Try new things</div></div>
+    </div>
+</div>
+    </section>
+    <section>
+        <h2>ᗯᕼᗩT ᔕᕼOᑌᒪᗪ ᗯE TᖇᑌᒪY ᐯᗩᒪᑌE?</h2>
+        <div class="flex-container">
+            <div class="flex-item">Be kind to yourself</div>
+            <div class="flex-item">Be kind to others</div>
+            <div class="flex-item">Be kind to the world</div>
+        </div>
+    </section>
+    <section> 
+        <h2>ᗪOᑎ'T ᒪET YOᑌᖇ ᗪᖇEᗩᗰᔕ ᗷE ᗪᖇEᗩᗰᔕ</h2>
+        <div class="responsive-box">What are YOU going to do for a better life?</div>
+    </section>
+    <section>
+        <h2>ᑭOᗯEᖇ TᕼᖇOᑌGᕼ EᐯEᖇY ᑕᕼᗩᒪᒪEᑎGE ᒪIᖴE GIᐯEᔕ</h2>
+        <div class="responsive-container">
+            <div class="column">You can do it!</div>
+            <div class="column">Believe in yourself!</div>
+            <div class="column">Don't give up!</div>
+        </div>
+    </section>
+    <section>
+        <h2>TᖇᗩᐯEᒪ TᕼE ᗯOᖇᒪᗪ</h2>
+        <img src="images/Cloudy.jpeg" alt="Cloudy sky" class="responsive-image">
+        </section>
+        <h2>𝐎𝐧𝐜𝐞 𝐲𝐨𝐮 𝐡𝐚𝐯𝐞 𝐭𝐚𝐬𝐭𝐞𝐝 𝐟𝐥𝐢𝐠𝐡𝐭, 𝐲𝐨𝐮 𝐰𝐢𝐥𝐥 𝐟𝐨𝐫𝐞𝐯𝐞𝐫 𝐰𝐚𝐥𝐤 𝐭𝐡𝐞 𝐞𝐚𝐫𝐭𝐡 𝐰𝐢𝐭𝐡 𝐲𝐨𝐮𝐫 𝐞𝐲𝐞𝐬 𝐭𝐮𝐫𝐧𝐞𝐝 𝐬𝐤𝐲𝐰𝐚𝐫𝐝.</h2>
+        <blockquote>— Leonardo da Vinci</blockquote>
+    <div class="content-box">
+        <section id="about">
+        <h3 style="color:purple;">About Me</h3>
+         <p>Hi, I'm Maria! I study information and communication technology at Varia,
+     while I do part of the cybersecurity course at Laurea. In my free time 
+     I love to play relaxing games and hanging out with my friends. 
+     My favorite food is sushi and I also love water. I have two tattoos, 
+     but definitely want way more & one of them is from one of my favorite shows Supernatural.</p>
+        </section>
+    </div>
+    <img src="images/Artsy.jpeg" alt="Artsy picture" width="200" height="300">
+    <section>
+    <h2 id="hobbies">ᗰY ᕼOᗷᗷIEᔕ</h2>
+    <ul>
+        <li>Playing games</li>
+        <li>Working out</li>
+        <li>Baking</li>
+    </ul>
+</section>
+    <h2>ᗰY ᖴᗩᐯOᖇITE ᗯEᗷ ᑭᗩGE</h2>
+    <p><a href="https://www.youtube.com">YouTube</a></p>
+    <section id="courses">
+    <h2>ᗰY OᑎGOIᑎG ᑕOᑌᖇᔕEᔕ</h2>
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Institution</th>
+        </tr>
+        <tr>
+            <td>Web Site Development</td>
+            <td>Laurea</td>
+        </tr>
+        <tr>
+            <td>Basic of Digital Service</td>
+            <td>Laurea</td>
+        </tr>
+        <tr>
+            <td>Basic of ICT Infrastructure and Cloud Services</td>
+            <td>Laurea</td>
+        </tr>
+        <tr>
+            <td>Effective Communication and Project Work</td>
+            <td>Laurea</td>
+        </tr>
+        <tr>
+            <td>Information and Communication Technology</td>
+            <td>Varia</td>
+        </tr>
+    </table>
+    </section>
+    <section id="contact">
+<h2>ᑕOᑎTᗩᑕT ᖴOᖇᗰ</h2>
+<form>
+    <label for="name">Name:</label>
+<input type="text" id="name" name="name"><br><br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email"><br><br>
+<input type="submit" value="Submit">
+</form>
+<button class="transition-button">Check this out!</button>
+<button class="btn btn-primary">Primary</button>
+<button class="btn btn-secondary">Secondary</button>
+<button class="btn btn-success">Success</button>
+<div class="alert alert-danger" role="alert">
+    Be aware of the dangers within each website you use!
+</div>
+<div class="card mx-auto my-3" style="width: 18rem;">
+    <img src="images/ME.jpeg" class="card-img-top" alt="Photo of Maria">
+    <div class="card-body">
+        <h5 class="card-title">Maria</h5>
+        <p class="card-text">ICT student at Varia and Laurea.</p>
+        <a href="#about" class="btn btn-primary">Learn More</a>
+    </div>
+</div>
+<div class="animation-box">ﮩ٨ـﮩﮩ٨ـ♡ﮩ٨ـﮩﮩ٨ـ</div>
+<ul class="pseudo-list">
+    <li>Listen to music</li>
+    <li>Play games</li>
+    <li>Have fun with friends</li>
+    <li>Always do things you truly enjoy doing</li>
+</ul>
+<img src="images/ME.jpeg" alt="Photo of Maria" class="filter-image" width="200" height="300">
+<blockquote class="quote">"𝖄𝖔𝖚 𝖘𝖍𝖔𝖚𝖑𝖉 𝖑𝖎𝖛𝖊 𝖞𝖔𝖚𝖗 𝖑𝖎𝖋𝖊 𝖙𝖔 𝖙𝖍𝖊 𝖋𝖚𝖑𝖑𝖊𝖘𝖙."</blockquote>
+    </section>
+</main>
+<footer>
+    <p>Copyright 2026 Maria</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

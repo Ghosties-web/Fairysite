@@ -1,0 +1,113 @@
+body {
+    background-color: #e17e9f;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: lightpink;
+    font-size: 2em;
+}
+
+p {
+    color: #c646c8;
+}
+
+.content-box {
+    background-color: pink;
+    border: 1px solid #e1bdbd;
+    margin: 40px auto;
+    max-width: 900px;
+    padding: 50px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #cd4599;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #cb6fc5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    border: 1px solid #891e64;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: #722166;
+    border: none;
+    border-radius: 4px;
+    color: #dd6fc2;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+
+input[type="submit"]:hover {
+    background-color: #bc36bc;
+}
+
+img {
+    display: block;
+    height: auto;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+a {
+    color: #c61ecf;
+    text-decoration: underline;
+}
+
+.pink-nav {
+    background-color: #df409f;
+    border-radius: 6px;
+    margin-bottom: 24px;
+}
+
+.pink-nav .navbar-brand,
+.pink-nav .navbar-nav .nav-link {
+    color: #000000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.pink-nav .navbar-nav .nav-link:hover,
+.pink-nav .navbar-nav .nav-link:focus {
+    background-color: #c935dd;
+    border-radius: 4px;
+    color: #000000;
+}
+
+.pink-nav .navbar-toggler {
+    background-color: #f129c2;
+    border: 1px solid #000000;
+}
